@@ -1,0 +1,19 @@
+{
+    "queue": [],
+    "completed": [],
+    "schema": {
+        "task": {
+            "id": "string (uuid)",
+            "type": "monitor | execute | delegate | review",
+            "status": "pending | active | paused | completed | failed",
+            "priority": "low | normal | high | urgent",
+            "createdBy": "antigravity | qwen",
+            "assignedTo": "antigravity | qwen | any",
+            "description": "string",
+            "context": "object (additional data)",
+            "createdAt": "ISO timestamp",
+            "updatedAt": "ISO timestamp",
+            "result": "object (output when completed)"
+        }
+    }
+}

@@ -1,0 +1,23 @@
+{
+  "version": "1.0.0",
+  "guidance": [],
+  "learnings": [],
+  "patterns": [],
+  "schema": {
+    "guidance": {
+      "id": "string",
+      "topic": "string",
+      "instruction": "string",
+      "examples": ["array of examples"],
+      "createdBy": "antigravity",
+      "createdAt": "ISO timestamp"
+    },
+    "learning": {
+      "id": "string",
+      "situation": "string",
+      "challenge": "string",
+      "resolution": "string",
+      "learnedAt": "ISO timestamp"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+# Super Agent Scheduled Tasks
+# Add to crontab with: crontab -e
+
+# Health check - Every day at 9am
+0 9 * * * /usr/bin/node "/home/john/Super agaent/scheduled.js" health
+
+# Backup - Every day at 11pm
+0 23 * * * /usr/bin/node "/home/john/Super agaent/scheduled.js" backup
+
+# Weekly summary - Every Sunday at 8pm
+0 20 * * 0 /usr/bin/node "/home/john/Super agaent/scheduled.js" summary

@@ -1,0 +1,25 @@
+{
+    "pending": [],
+    "resolved": [],
+    "schema": {
+        "escalation": {
+            "id": "string (uuid)",
+            "type": "help_needed | review_request | consultation | handoff",
+            "severity": "info | warning | critical",
+            "from": "qwen | antigravity",
+            "to": "antigravity | qwen",
+            "summary": "string (brief description)",
+            "context": {
+                "taskId": "string (related task if any)",
+                "error": "string (error message if applicable)",
+                "files": [
+                    "array of relevant file paths"
+                ],
+                "attempts": "number (how many times tried)"
+            },
+            "createdAt": "ISO timestamp",
+            "resolvedAt": "ISO timestamp or null",
+            "resolution": "string (how it was resolved)"
+        }
+    }
+}

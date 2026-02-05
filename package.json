@@ -1,0 +1,26 @@
+{
+  "name": "super-agaent",
+  "version": "1.0.0",
+  "description": "Super Agent System - Antigravity + OpenClaw collaboration for 24/7 automation",
+  "main": "src/daemon/index.js",
+  "type": "module",
+  "scripts": {
+    "daemon": "node src/daemon/index.js",
+    "daemon:dev": "node --watch src/daemon/index.js",
+    "start": "npm run daemon",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "openclaw",
+    "antigravity",
+    "automation"
+  ],
+  "author": "Super Agent",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^17.2.3"
+  },
+  "devDependencies": {}
+}

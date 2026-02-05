@@ -1,0 +1,21 @@
+[Unit]
+Description=Super Agent Daemon (Qwen 2.5)
+Documentation=https://github.com/your-repo/super-agent
+After=network.target ollama.service
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/node /home/john/Super\ agaent/src/daemon/index.js
+WorkingDirectory=/home/john/Super agaent
+Restart=on-failure
+RestartSec=10
+User=john
+Environment=NODE_ENV=production
+EnvironmentFile=/home/john/Super agaent/.env
+
+# Logging
+StandardOutput=append:/home/john/Super agaent/logs/daemon.log
+StandardError=append:/home/john/Super agaent/logs/daemon-error.log
+
+[Install]
+WantedBy=multi-user.target
